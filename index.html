@@ -677,7 +677,7 @@ td,th{padding:4px;text-align:left;border-bottom:1px solid var(--border-subtle)} 
   <a href="#play-online"><b>Play Online</b><span>Live real-player matchmaking</span></a>
   <a href="#play-friend"><b>Play a Friend</b><span>Private room code or same screen</span></a>
   <a href="#play-bots"><b>Play Bots</b><span>Practice vs 10 chicken AIs</span></a>
-  <a href="#watch-bots"><b>Watch Bots</b><span>Two bots clash on the board</span></a>
+  <a href="#watch-bots"><b>Watch Bots</b><span>Two bots go against eachother on the board</span></a>
   <a href="#puzzles"><b>Puzzles</b><span>Train tactics &amp; mates</span></a>
 </template>
 
@@ -713,9 +713,9 @@ td,th{padding:4px;text-align:left;border-bottom:1px solid var(--border-subtle)} 
             <div id="banner"></div>
             <div id="searchOverlay" hidden>
               <div class="search-spin"></div>
-              <h3>Searching for real opponent...</h3>
+              <h3>Searching for opponent...</h3>
               <p id="searchSub">10 min Rapid · ~800 Elo</p>
-              <div class="search-note">Waiting in the live matchmaking queue for a real player. Open a 2nd browser tab or have a friend click Play Online!</div>
+              <div class="search-note">Waiting in the matchmaking queue for a player. Open a 2nd browser tab or have a friend click Play Online.</div>
               <button id="onlineCancelBtn" class="plain" type="button">Cancel Search</button>
             </div>
             <div id="drawOfferBanner" hidden><span id="drawOfferText">Opponent offered a draw</span><button id="acceptDrawBtn" type="button">Accept</button><button id="declineDrawBtn" class="plain" type="button">Decline</button></div>
@@ -774,7 +774,7 @@ td,th{padding:4px;text-align:left;border-bottom:1px solid var(--border-subtle)} 
               <div class="rating-strip" id="onlineRatingStrip"></div>
               <div class="tc-grid" id="onlineTcGrid"></div>
               <div class="online-play-row"><div class="seg" id="onlineRatedSeg"><button data-r="1" class="on">Rated</button><button data-r="0">Unrated</button></div><button id="onlinePlayBtn" type="button">Play Online</button></div>
-              <div class="lobby-box"><div class="lobby-head"><span>Live Real Players Waiting</span><span id="lobbyStatusText">Connecting...</span></div><div id="lobbyList"><div class="note" style="font-size:11px">No other real players waiting right now. Click Play Online or open a 2nd tab!</div></div></div>
+              <div class="lobby-box"><div class="lobby-head"><span>Players Waiting</span><span id="lobbyStatusText">Connecting...</span></div><div id="lobbyList"><div class="note" style="font-size:11px">No other players waiting right now. Click Play Online or open a 2nd tab!</div></div></div>
             </div>
             <div id="onlineLive" hidden><div class="opp" id="onlineOpp"></div><div class="online-live-btns"><button id="onlineAbortResignBtn" class="plain" type="button">Abort</button><button id="onlineDrawBtn" class="plain" type="button">Offer Draw</button><button id="onlineFlipBtn" class="plain" type="button">Flip Board</button></div></div>
           </div>
@@ -815,7 +815,7 @@ td,th{padding:4px;text-align:left;border-bottom:1px solid var(--border-subtle)} 
           </div>
 
           <div class="mp" id="panelPuzzles">
-            <h3>Chicken Tactics</h3>
+            <h3>Tactics</h3>
             <div class="puzzle-stat-bar"><div class="pstat-box"><b id="puzRatingVal">800</b><span>Rating</span></div><div class="pstat-box"><b id="puzStreakVal">0</b><span>Streak</span></div><div class="pstat-box"><b id="puzSolvedVal">0/17</b><span>Solved</span></div></div>
             <select id="puzzleSel"></select>
             <div class="puzzle-btn-grid"><button id="puzzleHintBtn" class="plain" type="button">Hint</button><button id="puzzleRetryBtn" class="plain" type="button">Retry</button><button id="puzzleNextBtn" type="button">Next Puzzle</button></div>
@@ -877,15 +877,15 @@ td,th{padding:4px;text-align:left;border-bottom:1px solid var(--border-subtle)} 
 </ul>
 
 <div id="quotes" hidden>
-  <ul data-class="brilliant"><li>{piece} just laid a golden egg!</li><li>Egg-straordinary! A sacrifice worthy of the whole henhouse.</li><li>BRILLIANT! {piece} puts every egg in one basket and it works!</li></ul>
-  <ul data-class="great"><li>Great move! Cooked just right.</li><li>Nice peck! {piece} found the sharpest square in the yard.</li></ul>
-  <ul data-class="best"><li>The best move. Straight from the top of the pecking order.</li><li>{piece} finds the strongest continuation.</li></ul>
+  <ul data-class="brilliant"><li>{piece} Skipper would be proud.</li><li>Welcome to Brilliants bradar.</li><li>BRILLIANT! {piece} wowie zowie.</li></ul>
+  <ul data-class="great"><li>Great! Maybe a Brilliant next time.</li><li>Nice! {piece} found a good move huh?</li></ul>
+  <ul data-class="best"><li>The best move. I could do worse.</li><li>{piece} guess you found your lucky piece huh.</li></ul>
   <ul data-class="good"><li>A solid move. The flock approves.</li><li>Clean and steady play with the {piece}.</li></ul>
   <ul data-class="book"><li>Book move. Straight out of the Farmer’s Almanac.</li><li>Classic opening theory.</li></ul>
-  <ul data-class="inaccuracy"><li>Slightly inaccurate—there was a sharper grain nearby.</li><li>Not the freshest square for the {piece}.</li></ul>
-  <ul data-class="mistake"><li>Mistake! That plan leaves a gap in the coop.</li><li>Careful! The {piece} missed a stronger defense.</li></ul>
-  <ul data-class="blunder"><li>Blunder! Watch out for that tactical shot!</li><li>Fox in the henhouse! That drops major material.</li></ul>
-  <ul data-class="mate"><li>Checkmate! Winner winner, chicken dinner!</li><li>Checkmate! The coop is locked.</li></ul>
+  <ul data-class="inaccuracy"><li>Slightly inaccurate—you could do better.</li><li>Not the best place for your {piece}.</li></ul>
+  <ul data-class="mistake"><li>Mistake? That must've left a scratch.</li><li>Careful now.. The {piece} missed a stronger defense.</li></ul>
+  <ul data-class="blunder"><li>Blunder! I'd look away.</li><li>Uh oh?? That drops major material.</li></ul>
+  <ul data-class="mate"><li>Checkmate! Lucky duck aren't you?</li><li>Checkmate! time for you to rest. Or not..</li></ul>
 </div>
 
 <template id="classic-k"><svg viewBox="0 0 100 100"><text class="glyph" x="50" y="80" font-size="84" text-anchor="middle">&#9818;&#65038;</text></svg></template>
